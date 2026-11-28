@@ -1,0 +1,130 @@
+{
+  "_help": "Edit this file to change what the brief covers. 'regex' picks matching items out of the broad_feeds. A conflict's own 'feeds' are used as-is (no keyword filter). Each conflict needs a notes/<id>.md file.",
+  "broad_feeds": [
+    {
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+    },
+    {
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+    },
+    {
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/africa/rss"
+    },
+    {
+      "name": "UN News",
+      "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"
+    },
+    {
+      "name": "Africanews",
+      "url": "https://www.africanews.com/feed/rss"
+    },
+    {
+      "name": "The New Humanitarian",
+      "url": "https://www.thenewhumanitarian.org/rss/all.xml"
+    },
+    {
+      "name": "Crisis Group",
+      "url": "https://www.crisisgroup.org/rss.xml"
+    },
+    {
+      "name": "allAfrica",
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+Africa+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
+    },
+    {
+      "name": "ISW",
+      "url": "https://news.google.com/rss/search?q=site:understandingwar.org+Russian+Offensive+Campaign+Assessment+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+Ukraine+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "ukraine",
+      "name": "Ukraine–Russia war",
+      "regex": "ukrain|kyiv|zelensky|donbas|kharkiv|zaporizhzhia|kherson|donetsk|odesa|russian offensive campaign",
+      "feeds": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/ukraine/rss"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/news-archive/rss/"
+        }
+      ]
+    },
+    {
+      "id": "sudan",
+      "name": "Sudan",
+      "regex": "(?<!south )sudan|darfur|khartoum|el.fasher|\\brsf\\b|rapid support forces",
+      "feeds": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/sudan/rss"
+        },
+        {
+          "name": "Radio Dabanga",
+          "url": "https://www.dabangasudan.org/en/feed"
+        }
+      ]
+    },
+    {
+      "id": "drc",
+      "name": "Eastern DR Congo",
+      "regex": "congo|\\bdrc\\b|\\bm23\\b|goma|bukavu|\\bkivu\\b|kinshasa|ituri|\\badf\\b",
+      "feeds": []
+    },
+    {
+      "id": "sahel",
+      "name": "The Sahel (Mali, Burkina Faso, Niger)",
+      "regex": "\\bmali\\b|burkina|\\bniger\\b|sahel|jnim|bamako|ouagadougou|niamey|africa corps",
+      "feeds": []
+    },
+    {
+      "id": "somalia",
+      "name": "Somalia",
+      "regex": "somalia|mogadishu|shabaab|somaliland|puntland|aussom",
+      "feeds": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/somalia/rss"
+        }
+      ]
+    },
+    {
+      "id": "ethiopia",
+      "name": "Ethiopia",
+      "regex": "ethiopia|tigray|amhara|oromia|addis ababa|eritrea|\\bfano\\b|\\btplf\\b",
+      "feeds": []
+    },
+    {
+      "id": "lake-chad",
+      "name": "Lake Chad Basin",
+      "regex": "lake chad|boko haram|iswap|maiduguri|borno|\\bchad\\b|\\bn'djamena\\b|diffa",
+      "feeds": []
+    },
+    {
+      "id": "south-sudan",
+      "name": "South Sudan",
+      "regex": "south sudan|\\bjuba\\b|\\bkiir\\b|machar|upper nile|white army",
+      "feeds": []
+    }
+  ]
+}
