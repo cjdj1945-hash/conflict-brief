@@ -4,8 +4,12 @@ on:
   schedule:
     # 06:00 and 07:00 UTC: one of them is 7am in London whether it is GMT or BST.
     # brief.py skips the one that is too early or after the brief already exists.
-    - cron: "0 6 * * *"
-    - cron: "0 7 * * *"
+    # Top-of-hour slots are the ones GitHub drops most, so use off-minutes and add
+    # retries: brief.py does nothing if today's page already exists.
+    - cron: "17 6 * * *"
+    - cron: "17 7 * * *"
+    - cron: "43 8 * * *"
+    - cron: "43 11 * * *"
   workflow_dispatch: {} # the "Run workflow" button; always runs now
 
 permissions:
