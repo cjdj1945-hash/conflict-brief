@@ -1,9 +1,9 @@
-Seed note, written from general knowledge up to mid-2026. Check it and edit freely; the AI updates it only on significant change.
+**Background:** Ethiopia faces overlapping conflicts rooted in ethnic federalism, political centralisation, regional autonomy disputes and competition for territory. The 2020–2022 Tigray war ended formally with the Pretoria Agreement, but its incomplete implementation and renewed political tensions have reignited fighting. Separate insurgencies have persisted in Oromia and Amhara.
 
-**Background:** The 2020–22 Tigray war ended with the Pretoria agreement (November 2022), but several other conflicts continue.
+**Key actors:** Prime Minister Abiy Ahmed's federal government and Ethiopian National Defence Force (ENDF) face the Tigray Defence Forces (TDF), TPLF-linked factions, Amhara Fano militias and the Oromo Liberation Army (OLA). Eritrea is a significant regional actor, with alleged involvement and support for opposition forces disputed by the parties.
 
-**Key actors:** The federal government under Prime Minister Abiy Ahmed; the Tigray People's Liberation Front (TPLF), now split internally; Fano militias in Amhara (insurgency since 2023); the Oromo Liberation Army in Oromia; Eritrea, whose relations with Ethiopia have worsened over Ethiopia's talk of sea access.
+**Territory and front lines:** Federal forces and the Tigray Peace Force (TPF) recaptured Mekelle in October 2026 and control much of Tigray, although TDF forces retain positions in some rural areas. Fighting also continues in Amhara and Oromia.
 
-**Territory:** The federal government faces armed opposition across Amhara and Oromia, and the Tigray interim administration is unstable.
+**Humanitarian situation:** Conflict has caused mass displacement, civilian deaths, destruction of infrastructure and severe restrictions on humanitarian access. Food insecurity remains widespread.
 
-**Recent trends:** (to be filled in from the daily briefs; edit this line)
+**Recent trends:** Fighting resumed in Tigray in August 2026 and intensified in September. Ethiopia-Eritrea relations have deteriorated sharply, with military buildups reported near Badme. The risk of a wider regional conflict has increased.

@@ -1,7 +1,9 @@
-**Background:** Independent since 2011; civil war from 2013 to 2018, ended by a power-sharing peace deal that has since broken down.
+**Background:** South Sudan became independent in 2011 but descended into civil war in December 2013 following a power struggle between President Salva Kiir and his former vice-president Riek Machar. The 2018 Revitalised Peace Agreement established a framework for power-sharing, but implementation has repeatedly stalled.
 
-**Key actors:** President Salva Kiir and the SPLM-IG; First Vice-President Riek Machar and SPLM-IO (Machar was arrested in March 2025 and put on trial); the "White Army" militia in Upper Nile; the Ugandan military, which is deployed in support of Kiir.
+**Key actors:** President Kiir's government and the South Sudan People's Defence Forces (SSPDF) face opposition forces associated with Machar's Sudan People's Liberation Movement-in-Opposition (SPLM-IO). The Nuer White Army militia has also fought alongside opposition forces. Uganda has deployed troops in support of Kiir. The African Union, IGAD and UN are involved in diplomatic efforts.
 
-**Politics:** Elections have been postponed repeatedly. The latest date, December 2026, has reportedly been pushed to early 2027 (Africanews, 29 Nov 2026; single source). The economy depends on oil exports, which were disrupted by the war in Sudan.
+**Territory and front lines:** Fighting is concentrated in Upper Nile and Jonglei, with instability also affecting other regions. Government forces retain control of Juba and major administrative centres, but armed opposition groups remain active in rural areas.
 
-**Recent trends:** (to be filled in from the daily briefs; edit this line)
+**Humanitarian situation:** More than two-thirds of the population require humanitarian assistance. Millions are displaced internally or across borders, while food insecurity, sexual violence and attacks on civilian infrastructure remain serious concerns.
+
+**Recent trends:** The 2018 peace agreement has effectively unravelled following renewed fighting, the detention and prosecution of Machar, and the government's moves against political opponents. Intercommunal violence also continues, while preparations for elections remain politically contentious.

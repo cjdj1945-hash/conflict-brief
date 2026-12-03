@@ -1,9 +1,9 @@
-Seed note, written from general knowledge up to mid-2026. Check it and edit freely; the AI updates it only on significant change.
+**Background:** The Lake Chad Basin insurgency began with Boko Haram's uprising in northeastern Nigeria in 2009. It subsequently spread into Cameroon, Chad and Niger, exploiting weak state presence, poverty, marginalisation and porous borders. Competition over resources and climate pressures compound insecurity.
 
-**Background:** Boko Haram began its insurgency in north-east Nigeria in 2009 and spread across the Lake Chad region. It later split into factions, including Islamic State West Africa Province (ISWAP).
+**Key actors:** Islamic State West Africa Province (ISWAP) is the principal jihadist force in the region. Boko Haram's remaining factions continue to operate independently. The Nigerian military and the armed forces of Cameroon, Chad and Niger conduct counterinsurgency operations, including through regional security cooperation.
 
-**Key actors:** Boko Haram (JAS) and ISWAP; the armed forces of Nigeria, Chad, Niger and Cameroon; the Multinational Joint Task Force (MNJTF); local vigilante groups.
+**Territory and front lines:** ISWAP and Boko Haram operate around Lake Chad, particularly in Borno State, northeastern Nigeria, and border areas of Niger, Chad and Cameroon's Far North. Neither group controls the entire basin, but both maintain the ability to attack military positions and civilian settlements.
 
-**Territory:** Attacks are concentrated in Borno State (Nigeria), Cameroon's Far North, western Chad and Niger's Diffa region, affecting millions of displaced people.
+**Humanitarian situation:** Millions have been displaced, with severe food insecurity, disrupted farming and fishing, attacks on civilians, kidnappings and restricted humanitarian access.
 
-**Recent trends:** (to be filled in from the daily briefs; edit this line)
+**Recent trends:** ISWAP has expanded its technical capabilities, including drone development, according to a November 2026 security assessment. Boko Haram kidnappings for ransom have also increased in Cameroon's Far North. IOM estimated more than 3.3 million internally displaced people across the four basin countries in August 2026.

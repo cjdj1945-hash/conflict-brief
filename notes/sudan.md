@@ -1,9 +1,9 @@
-**Background:** War began in April 2023 when the Sudanese Armed Forces (SAF) and the paramilitary Rapid Support Forces (RSF) fell out after the 2021 coup and a failed transition to civilian rule.
+**Background:** Sudan's current civil war began on 15 April 2023 following a power struggle between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF). Disagreements over military integration and the country's political transition escalated into nationwide fighting.
 
-**Key actors:** SAF under General Abdel Fattah al-Burhan; RSF under Mohamed Hamdan Dagalo ('Hemedti'); allied militias and armed groups; outside backers accused of arming each side (UAE is widely accused of backing the RSF). International mediators: the Quad (US, Saudi Arabia, Egypt, and the UAE, which withdrew from the Quad in early December 2026), African Union, UN.
+**Key actors:** The SAF is led by General Abdel Fattah al-Burhan, while the RSF is commanded by Mohamed Hamdan Dagalo (Hemedti). Both forces rely on allied militias and external support. Egypt is closely aligned with the SAF, while the UAE has been widely accused of supporting the RSF, an allegation it denies. Saudi Arabia, the United States and Egypt have participated in diplomatic initiatives.
 
-**Territory and front lines:** SAF holds the east and, after 2025, retook Khartoum; the RSF holds most of Darfur (including El Fasher, captured in late 2025) and parts of Kordofan. Fighting around Bara and al-Obeid in Kordofan has shifted front lines in recent months.
+**Territory and front lines:** The SAF controls Khartoum, much of eastern Sudan and key northern areas. The RSF controls most of Darfur and substantial territory in western Sudan, with fighting concentrated in Kordofan and Blue Nile.
 
-**Humanitarian situation:** One of the world's largest displacement and hunger crises, with famine declared in parts of the country and mass atrocities reported, especially in Darfur. People with disabilities face mounting hardship as income, aids and mobility are lost.
+**Humanitarian situation:** Sudan faces one of the world's worst humanitarian disasters, with mass displacement, famine conditions, ethnic violence, sexual violence and widespread destruction of healthcare and civilian infrastructure.
 
-**Recent trends:** Diplomatic mediation is fragmenting with the UAE's withdrawal from the Quad (reported 2 December 2026); Kordofan front lines are contested around Bara and al-Obeid.
+**Recent trends:** Fighting has shifted towards Kordofan and Blue Nile following the SAF's recapture of Khartoum and the RSF's capture of El Fasher in 2025. Blue Nile has seen renewed displacement. On 2 December 2026, the UAE announced its withdrawal from the Quad diplomatic framework on Sudan, complicating international mediation.
