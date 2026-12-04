@@ -165,7 +165,7 @@ def main():
     day = now.date().isoformat()
     page = DOCS / f"{day}.html"
     if not force and not due(now, page.exists()):
-        print("Not due (before 7am London, or today's brief already exists).")
+        print(f"Not due: London time {now:%Y-%m-%d %H:%M}, page exists: {page.exists()}.")
         return
 
     socket.setdefaulttimeout(20)  # feedparser has no timeout of its own
