@@ -11,6 +11,10 @@ on:
     - cron: "43 8 * * *"
     - cron: "43 11 * * *"
   workflow_dispatch: {} # the "Run workflow" button; always runs now
+  # GitHub's own cron runs hours late, so an outside timer (cron-job.org) calls this on time.
+  # Not --force: it does nothing if today's brief already exists.
+  repository_dispatch:
+    types: [brief]
 
 permissions:
   contents: write
